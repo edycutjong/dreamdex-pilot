@@ -16,12 +16,12 @@
     "spike": "node scripts/spike.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
-    "@somnia-chain/markets-sdk": "0.32.1",
-    "viem": "2.57.10",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@somnia-chain/markets-sdk": "0.35.0",
+    "viem": "2.58.16",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
